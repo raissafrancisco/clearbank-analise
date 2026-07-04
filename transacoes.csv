@@ -1,0 +1,28 @@
+id,data,cliente_id,tipo,valor,descricao,categoria
+1,2026-01-05,CLI001,credito,3500.00,Salário janeiro,salario
+2,2026-01-12,CLI002,debito,180.50,Supermercado,compra
+3,2026-01-20,CLI001,debito,abc,Erro de sistema,compra
+4,2026-01-22,CLI003,debito,45.90,Farmácia,compra
+5,2026-01-28,CLI002,credito,1200.00,Freelance,salario
+6,2026-02-03,,debito,200.00,Sem cliente,transferencia
+7,2026-02-05,CLI001,credito,3500.00,Salário fevereiro,salario
+8,2026-02-10,CLI003,debito,320.75,Conta de luz,conta
+9,2026-02-14,CLI003,credito,15000.00,Transferência suspeita,transferencia
+10,2026-02-18,CLI002,debito,320.00,Conta de luz,conta
+11,2026-02/20,CLI001,debito,89.00,Restaurante,compra
+12,2026-02-25,CLI003,debito,-50.00,Estorno inválido,compra
+13,2026-03-01,CLI001,credito,3500.00,Salário março,salario
+14,2026-03-05,CLI002,credito,2800.00,Salário março,salario
+15,2026-03-10,CLI003,debito,99.90,Streaming,assinatura
+16,2026-03-14,CLI001,debito,650.30,Supermercado,compra
+17,2026-03-18,CLI002,credito,12500.00,Venda de veículo,transferencia
+18,2026-03-20,CLI004,debito,,Valor vazio,compra
+19,2026-03-22,CLI003,debito,210.00,Internet,conta
+20,2026-03-25,CLI001,credito,300.00,Reembolso,transferencia
+21,2026-04-02,CLI002,debito,150.00,Academia,assinatura
+22,2026-04-08,CLI004,tipo_invalido,500.00,Tipo errado,compra
+23,2026-04-10,CLI001,debito,275.40,Supermercado,compra
+24,2026-04-15,CLI003,credito,3200.00,Salário abril,salario
+25,2026-04-20,CLI002,debito,410.00,Cartão de crédito,conta
+1,2026-01-05,CLI001,credito,3500.00,Salário janeiro (duplicada),salario
+15,2026-03-10,CLI003,debito,99.90,Streaming (duplicada),assinatura
